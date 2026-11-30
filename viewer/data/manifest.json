@@ -106,7 +106,7 @@
      "dy": 0.03999999999999915,
      "cells": 3780,
      "cells_excluded_radar": 0,
-     "observed_total_in": 1.376,
+     "observed_total_in": 1.484,
      "file": "2026-27/CAR_mean_error.bin",
      "stats": {
       "events": 2,
@@ -175,6 +175,17 @@
      ],
      "episodes": [
       {
+       "start": "2026-11-29T06:00Z",
+       "end": "2026-11-29T18:00Z",
+       "hours": 12,
+       "mean_in": 0.108,
+       "max_in": 2.3,
+       "area_ge01_pct": 22.01,
+       "area_ge1_pct": 3.47,
+       "ongoing": true,
+       "event_ids": []
+      },
+      {
        "start": "2026-11-28T06:00Z",
        "end": "2026-11-28T12:00Z",
        "hours": 6,
@@ -182,7 +193,7 @@
        "max_in": 1.0,
        "area_ge01_pct": 1.4,
        "area_ge1_pct": 0.03,
-       "ongoing": true,
+       "ongoing": false,
        "event_ids": []
       },
       {
@@ -191,7 +202,7 @@
        "hours": 6,
        "mean_in": 0.024,
        "max_in": 0.5,
-       "area_ge01_pct": 7.49,
+       "area_ge01_pct": 7.46,
        "area_ge1_pct": 0.0,
        "ongoing": false,
        "event_ids": []
@@ -291,20 +302,31 @@
      "dy": 0.04000000000000625,
      "cells": 3858,
      "cells_excluded_radar": 75,
-     "observed_total_in": 0.405,
+     "observed_total_in": 0.427,
      "file": null,
      "stats": null,
      "events": [],
      "episodes": [
       {
+       "start": "2026-11-29T00:00Z",
+       "end": "2026-11-29T12:00Z",
+       "hours": 12,
+       "mean_in": 0.021,
+       "max_in": 1.2,
+       "area_ge01_pct": 6.87,
+       "area_ge1_pct": 0.08,
+       "ongoing": true,
+       "event_ids": []
+      },
+      {
        "start": "2026-11-28T00:00Z",
        "end": "2026-11-28T12:00Z",
        "hours": 12,
-       "mean_in": 0.012,
-       "max_in": 1.9,
-       "area_ge01_pct": 3.14,
-       "area_ge1_pct": 0.21,
-       "ongoing": true,
+       "mean_in": 0.014,
+       "max_in": 2.0,
+       "area_ge01_pct": 3.29,
+       "area_ge1_pct": 0.23,
+       "ongoing": false,
        "event_ids": []
       },
       {
@@ -396,7 +418,7 @@
      "dy": 0.04000000000000625,
      "cells": 1885,
      "cells_excluded_radar": 954,
-     "observed_total_in": 0.601,
+     "observed_total_in": 0.747,
      "file": "2026-27/BTV_mean_error.bin",
      "stats": {
       "events": 2,
@@ -466,12 +488,12 @@
      "episodes": [
       {
        "start": "2026-11-28T00:00Z",
-       "end": "2026-11-28T12:00Z",
-       "hours": 12,
-       "mean_in": 0.013,
-       "max_in": 1.7,
-       "area_ge01_pct": 3.34,
-       "area_ge1_pct": 0.11,
+       "end": "2026-11-29T12:00Z",
+       "hours": 36,
+       "mean_in": 0.179,
+       "max_in": 2.9,
+       "area_ge01_pct": 38.51,
+       "area_ge1_pct": 1.7,
        "ongoing": true,
        "event_ids": []
       },
@@ -546,8 +568,8 @@
      "counts": {}
     }
    },
-   "updated": "2026-11-28T23:44Z",
-   "nohrsc_through": "2026-11-28T18:00Z",
+   "updated": "2026-11-30T00:21Z",
+   "nohrsc_through": "2026-11-29T18:00Z",
    "ndfd_archive_complete_through": "2026-11-23",
    "ndfd_latest_run": "2026-11-23T23:47Z"
   }
