@@ -108,10 +108,10 @@
   ],
   "BOX": []
  },
- "updated": "2026-11-30T00:21Z",
- "asof": "2026-11-30T00:00Z",
- "nohrsc_through": "2026-11-29T18:00Z",
- "ndfd_archive_complete_through": "2026-11-23",
+ "updated": "2026-12-01T08:35Z",
+ "asof": "2026-12-01T08:00Z",
+ "nohrsc_through": "2026-12-01T06:00Z",
+ "ndfd_archive_complete_through": "2026-11-25",
  "season": "2026-27",
  "window_stats": {
   "CAR|2026-10-13T12:00Z|2026-10-14T06:00Z": {
@@ -291,14 +291,44 @@
   "GYX|2026-11-28T00:00Z|2026-11-28T12:00Z": {
    "mean": 0.014,
    "max": 2.0,
-   "p01": 3.29,
+   "p01": 3.34,
    "p1": 0.23
   },
   "BTV|2026-11-29T00:00Z|2026-11-29T06:00Z": {
    "mean": 0.147,
-   "max": 1.8,
-   "p01": 35.01,
+   "max": 1.9,
+   "p01": 34.85,
    "p1": 0.58
+  },
+  "CAR|2026-11-29T06:00Z|2026-11-29T12:00Z": {
+   "mean": 0.101,
+   "max": 2.1,
+   "p01": 21.4,
+   "p1": 3.41
+  },
+  "CAR|2026-11-29T06:00Z|2026-11-29T18:00Z": {
+   "mean": 0.108,
+   "max": 2.3,
+   "p01": 22.01,
+   "p1": 3.47
+  },
+  "CAR|2026-11-30T06:00Z|2026-11-30T12:00Z": {
+   "mean": 0.005,
+   "max": 0.2,
+   "p01": 2.8,
+   "p1": 0.0
+  },
+  "GYX|2026-11-29T00:00Z|2026-11-29T12:00Z": {
+   "mean": 0.02,
+   "max": 1.2,
+   "p01": 6.4,
+   "p1": 0.08
+  },
+  "BTV|2026-11-28T00:00Z|2026-11-29T12:00Z": {
+   "mean": 0.178,
+   "max": 2.9,
+   "p01": 38.3,
+   "p1": 1.64
   }
  },
  "episodes": {
@@ -414,7 +444,18 @@
     "max_in": 2.3,
     "area_ge01_pct": 22.01,
     "area_ge1_pct": 3.47,
-    "ongoing": true,
+    "ongoing": false,
+    "event_ids": []
+   },
+   {
+    "start": "2026-11-30T06:00Z",
+    "end": "2026-11-30T12:00Z",
+    "hours": 6,
+    "mean_in": 0.005,
+    "max_in": 0.2,
+    "area_ge01_pct": 2.8,
+    "area_ge1_pct": 0.0,
+    "ongoing": false,
     "event_ids": []
    }
   ],
@@ -502,7 +543,7 @@
     "hours": 12,
     "mean_in": 0.014,
     "max_in": 2.0,
-    "area_ge01_pct": 3.29,
+    "area_ge01_pct": 3.34,
     "area_ge1_pct": 0.23,
     "ongoing": false,
     "event_ids": []
@@ -511,11 +552,11 @@
     "start": "2026-11-29T00:00Z",
     "end": "2026-11-29T12:00Z",
     "hours": 12,
-    "mean_in": 0.021,
+    "mean_in": 0.02,
     "max_in": 1.2,
-    "area_ge01_pct": 6.87,
+    "area_ge01_pct": 6.4,
     "area_ge1_pct": 0.08,
-    "ongoing": true,
+    "ongoing": false,
     "event_ids": []
    }
   ],
@@ -561,11 +602,11 @@
     "start": "2026-11-28T00:00Z",
     "end": "2026-11-29T12:00Z",
     "hours": 36,
-    "mean_in": 0.179,
+    "mean_in": 0.178,
     "max_in": 2.9,
-    "area_ge01_pct": 38.51,
-    "area_ge1_pct": 1.7,
-    "ongoing": true,
+    "area_ge01_pct": 38.3,
+    "area_ge1_pct": 1.64,
+    "ongoing": false,
     "event_ids": []
    }
   ],
@@ -583,5 +624,5 @@
    }
   ]
  },
- "ndfd_latest_run": "2026-11-23T23:47Z"
+ "ndfd_latest_run": "2026-11-26T00:16Z"
 }
