@@ -313,7 +313,7 @@
      "dy": 0.04000000000000625,
      "cells": 3858,
      "cells_excluded_radar": 75,
-     "observed_total_in": 0.43,
+     "observed_total_in": 0.431,
      "file": null,
      "stats": null,
      "events": [],
@@ -559,7 +559,7 @@
      "dy": 0.03999999999999915,
      "cells": 1754,
      "cells_excluded_radar": 0,
-     "observed_total_in": 0.067,
+     "observed_total_in": 0.066,
      "file": null,
      "stats": null,
      "events": [],
@@ -579,8 +579,8 @@
      "counts": {}
     }
    },
-   "updated": "2026-12-02T15:14Z",
-   "nohrsc_through": "2026-12-02T12:00Z",
+   "updated": "2026-12-03T19:33Z",
+   "nohrsc_through": "2026-12-03T12:00Z",
    "ndfd_archive_complete_through": "2026-11-25",
    "ndfd_latest_run": "2026-11-26T00:16Z"
   }
