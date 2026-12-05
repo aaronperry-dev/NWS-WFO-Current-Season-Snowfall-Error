@@ -579,10 +579,10 @@
      "counts": {}
     }
    },
-   "updated": "2026-12-03T19:33Z",
-   "nohrsc_through": "2026-12-03T12:00Z",
-   "ndfd_archive_complete_through": "2026-11-25",
-   "ndfd_latest_run": "2026-11-26T00:16Z"
+   "updated": "2026-12-05T01:00Z",
+   "nohrsc_through": "2026-12-04T18:00Z",
+   "ndfd_archive_complete_through": "2026-11-27",
+   "ndfd_latest_run": "2026-11-27T23:47Z"
   }
  },
  "default_season": "2026-27"
