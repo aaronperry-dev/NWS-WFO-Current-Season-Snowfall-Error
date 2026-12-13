@@ -118,9 +118,9 @@
   ],
   "BOX": []
  },
- "updated": "2026-12-12T09:40Z",
- "asof": "2026-12-12T09:00Z",
- "nohrsc_through": "2026-12-12T06:00Z",
+ "updated": "2026-12-13T07:36Z",
+ "asof": "2026-12-13T07:00Z",
+ "nohrsc_through": "2026-12-13T06:00Z",
  "ndfd_archive_complete_through": "2026-11-27",
  "season": "2026-27",
  "window_stats": {
@@ -423,6 +423,24 @@
    "max": 0.3,
    "p01": 1.56,
    "p1": 0.0
+  },
+  "GYX|2026-12-12T12:00Z|2026-12-12T18:00Z": {
+   "mean": 0.008,
+   "max": 0.6,
+   "p01": 3.34,
+   "p1": 0.0
+  },
+  "BTV|2026-12-11T06:00Z|2026-12-11T12:00Z": {
+   "mean": 0.004,
+   "max": 0.2,
+   "p01": 1.64,
+   "p1": 0.0
+  },
+  "BTV|2026-12-12T00:00Z|2026-12-12T18:00Z": {
+   "mean": 0.033,
+   "max": 1.1,
+   "p01": 11.09,
+   "p1": 0.05
   }
  },
  "episodes": {
@@ -742,6 +760,17 @@
     "area_ge1_pct": 0.0,
     "ongoing": false,
     "event_ids": []
+   },
+   {
+    "start": "2026-12-12T12:00Z",
+    "end": "2026-12-12T18:00Z",
+    "hours": 6,
+    "mean_in": 0.008,
+    "max_in": 0.6,
+    "area_ge01_pct": 3.34,
+    "area_ge1_pct": 0.0,
+    "ongoing": false,
+    "event_ids": []
    }
   ],
   "BTV": [
@@ -817,13 +846,24 @@
    },
    {
     "start": "2026-12-11T06:00Z",
-    "end": "2026-12-12T06:00Z",
-    "hours": 24,
-    "mean_in": 0.061,
-    "max_in": 1.3,
-    "area_ge01_pct": 24.03,
+    "end": "2026-12-11T12:00Z",
+    "hours": 6,
+    "mean_in": 0.004,
+    "max_in": 0.2,
+    "area_ge01_pct": 1.64,
+    "area_ge1_pct": 0.0,
+    "ongoing": false,
+    "event_ids": []
+   },
+   {
+    "start": "2026-12-12T00:00Z",
+    "end": "2026-12-12T18:00Z",
+    "hours": 18,
+    "mean_in": 0.033,
+    "max_in": 1.1,
+    "area_ge01_pct": 11.09,
     "area_ge1_pct": 0.05,
-    "ongoing": true,
+    "ongoing": false,
     "event_ids": []
    }
   ],
