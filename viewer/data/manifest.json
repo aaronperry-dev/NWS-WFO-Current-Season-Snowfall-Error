@@ -381,7 +381,7 @@
      "dy": 0.04000000000000625,
      "cells": 3858,
      "cells_excluded_radar": 75,
-     "observed_total_in": 0.674,
+     "observed_total_in": 0.684,
      "file": null,
      "stats": null,
      "events": [],
@@ -390,9 +390,9 @@
        "start": "2026-12-12T12:00Z",
        "end": "2026-12-12T18:00Z",
        "hours": 6,
-       "mean_in": 0.008,
+       "mean_in": 0.016,
        "max_in": 0.6,
-       "area_ge01_pct": 3.34,
+       "area_ge01_pct": 6.51,
        "area_ge1_pct": 0.0,
        "ongoing": false,
        "event_ids": []
@@ -541,7 +541,7 @@
      "dy": 0.04000000000000625,
      "cells": 1885,
      "cells_excluded_radar": 954,
-     "observed_total_in": 0.966,
+     "observed_total_in": 0.988,
      "file": "2026-27/BTV_mean_error.bin",
      "stats": {
       "events": 2,
@@ -613,9 +613,9 @@
        "start": "2026-12-12T00:00Z",
        "end": "2026-12-12T18:00Z",
        "hours": 18,
-       "mean_in": 0.033,
+       "mean_in": 0.036,
        "max_in": 1.1,
-       "area_ge01_pct": 11.09,
+       "area_ge01_pct": 11.67,
        "area_ge1_pct": 0.05,
        "ongoing": false,
        "event_ids": []
@@ -735,8 +735,8 @@
      "counts": {}
     }
    },
-   "updated": "2026-12-13T07:36Z",
-   "nohrsc_through": "2026-12-13T06:00Z",
+   "updated": "2026-12-14T07:59Z",
+   "nohrsc_through": "2026-12-14T00:00Z",
    "ndfd_archive_complete_through": "2026-11-27",
    "ndfd_latest_run": "2026-11-27T23:47Z"
   }
