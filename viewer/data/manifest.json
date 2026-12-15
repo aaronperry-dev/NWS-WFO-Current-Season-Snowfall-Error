@@ -106,21 +106,21 @@
      "dy": 0.03999999999999915,
      "cells": 3780,
      "cells_excluded_radar": 0,
-     "observed_total_in": 3.015,
+     "observed_total_in": 3.018,
      "file": "2026-27/CAR_mean_error.bin",
      "stats": {
-      "events": 2,
-      "mean_error": -0.4292968809604645,
-      "mae": 0.4529845118522644,
-      "rmse": 0.8262348771095276,
-      "percent_bias": -82.49046325683594,
-      "hit_rate": 95.17204587890103,
-      "mean_forecast": 0.09112316370010376,
-      "mean_observed": 0.5204199552536011,
-      "mean_event_error": -0.4292968511581421,
+      "events": 3,
+      "mean_error": -0.513931155204773,
+      "mae": 0.545906126499176,
+      "rmse": 0.9117336869239807,
+      "percent_bias": -66.461181640625,
+      "hit_rate": 94.03396461278564,
+      "mean_forecast": 0.2593490183353424,
+      "mean_observed": 0.773280143737793,
+      "mean_event_error": -0.5139312148094177,
       "mean_error_ci90": null,
       "area_pct_gt_p05": 0.0,
-      "area_pct_lt_m05": 41.66444385169378,
+      "area_pct_lt_m05": 45.05201387036543,
       "cells": 3780,
       "cells_excluded_radar": 0,
       "small_sample": true
@@ -132,9 +132,22 @@
        "end": "2026-12-06T00:00Z",
        "hours": 18,
        "obs_cwa_mean": 1.279,
-       "status": "pending_forecast",
+       "status": "verified",
        "basis": "local",
-       "area_pct": 47.6
+       "area_pct": 47.6,
+       "file": "2026-27/events/CAR_2026120506_error.bin",
+       "run": "2026-12-04T16:16Z",
+       "lead_hours": 13.7,
+       "mean_forecast": 0.5958006978034973,
+       "mean_observed": 1.2790005207061768,
+       "mean_error": -0.6831998229026794,
+       "mae": 0.7317495346069336,
+       "rmse": 1.0622837543487549,
+       "percent_bias": -53.41669464111328,
+       "hit_rate": 91.75780208055482,
+       "max_observed": 4.6820268630981445,
+       "max_forecast": 2.772106170654297,
+       "cells": 3749
       },
       {
        "id": "2026101612",
@@ -368,8 +381,7 @@
       }
      ],
      "counts": {
-      "verified": 2,
-      "pending_forecast": 1
+      "verified": 3
      }
     },
     "GYX": {
@@ -390,9 +402,9 @@
        "start": "2026-12-12T12:00Z",
        "end": "2026-12-12T18:00Z",
        "hours": 6,
-       "mean_in": 0.016,
+       "mean_in": 0.015,
        "max_in": 0.6,
-       "area_ge01_pct": 6.51,
+       "area_ge01_pct": 6.01,
        "area_ge1_pct": 0.0,
        "ongoing": false,
        "event_ids": []
@@ -615,7 +627,7 @@
        "hours": 18,
        "mean_in": 0.036,
        "max_in": 1.1,
-       "area_ge01_pct": 11.67,
+       "area_ge01_pct": 11.62,
        "area_ge1_pct": 0.05,
        "ongoing": false,
        "event_ids": []
@@ -735,10 +747,10 @@
      "counts": {}
     }
    },
-   "updated": "2026-12-14T07:59Z",
-   "nohrsc_through": "2026-12-14T00:00Z",
-   "ndfd_archive_complete_through": "2026-11-27",
-   "ndfd_latest_run": "2026-11-27T23:47Z"
+   "updated": "2026-12-15T13:59Z",
+   "nohrsc_through": "2026-12-15T12:00Z",
+   "ndfd_archive_complete_through": "2026-12-11",
+   "ndfd_latest_run": "2026-12-11T23:47Z"
   }
  },
  "default_season": "2026-27"
