@@ -1,8 +1,8 @@
 season,office,event_start_utc,event_end_utc,hours,status,basis,area_ge_min_pct,observed_cwa_mean_in,mean_forecast,mean_observed,mean_error,mae,rmse,percent_bias,hit_rate,max_observed,max_forecast,forecast_run_utc,lead_hours
-2026-27,GYX,2026-12-16T18:00Z,2026-12-17T06:00Z,12,pending_forecast,cwa_mean,,3.431,,,,,,,,,,,
-2026-27,CAR,2026-12-16T18:00Z,2026-12-17T12:00Z,18,ongoing,cwa_mean,,3.856,,,,,,,,,,,
-2026-27,BTV,2026-12-16T12:00Z,2026-12-17T06:00Z,18,pending_forecast,cwa_mean,,2.312,,,,,,,,,,,
-2026-27,BOX,2026-12-16T12:00Z,2026-12-17T06:00Z,18,pending_forecast,local,6.5,0.258,,,,,,,,,,,
+2026-27,GYX,2026-12-16T18:00Z,2026-12-17T06:00Z,12,pending_forecast,cwa_mean,,3.312,,,,,,,,,,,
+2026-27,CAR,2026-12-16T18:00Z,2026-12-17T12:00Z,18,pending_forecast,cwa_mean,,3.357,,,,,,,,,,,
+2026-27,BTV,2026-12-16T12:00Z,2026-12-17T06:00Z,18,pending_forecast,cwa_mean,,2.384,,,,,,,,,,,
+2026-27,BOX,2026-12-16T12:00Z,2026-12-17T00:00Z,12,pending_forecast,local,5.8,0.224,,,,,,,,,,,
 2026-27,CAR,2026-12-05T06:00Z,2026-12-06T00:00Z,18,verified,local,47.6,1.279,0.596,1.279,-0.683,0.732,1.062,-53.417,91.758,4.682,2.772,2026-12-04T16:16Z,13.7
 2026-27,BTV,2026-11-14T12:00Z,2026-11-15T06:00Z,18,verified,local,10.9,0.312,0.334,0.347,-0.013,0.227,0.357,-3.881,99.947,2.753,1.748,2026-11-13T09:16Z,26.7
 2026-27,BTV,2026-11-12T12:00Z,2026-11-13T12:00Z,24,verified,local,9.8,0.191,0.88,0.224,0.656,0.771,1.111,293.084,92.834,2.344,5.496,2026-11-11T23:47Z,12.2
